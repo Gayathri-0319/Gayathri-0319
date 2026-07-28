@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋 I'm Gayathri
 
-<!--
-**Gayathri-0319/Gayathri-0319** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at alliantgroup with 1+ year of experience building enterprise backend and full-stack applications using .NET Core, React, SQL Server, and REST APIs.
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C#
+- Java
+- .NET Core
+- ASP.NET Core
+- React
+- SQL Server
+- MongoDB
+- Azure
+- AWS
+
+## Currently Learning
+
+- Distributed Systems
+- System Design
+- Open Source Contribution
+- Data Structures & Algorithms
+
+## Featured Projects
+
+⭐ AlgoMorph – Algorithm Visualizer
+
+⭐ ChainBallot – Secure Online Voting Platform
