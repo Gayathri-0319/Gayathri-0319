@@ -1,28 +1,107 @@
-# Hi 👋 I'm Gayathri
+## 👩‍💻 About Me
 
-Software Engineer at alliantgroup with 1+ year of experience building enterprise backend and full-stack applications using .NET Core, React, SQL Server, and REST APIs.
+Hi! I'm **Gayathri**, a Software Engineer with 1+ year of experience building enterprise backend and full-stack applications.
 
-## Technologies
+Currently working at **alliantgroup**, where I develop scalable backend services using **.NET Core, SQL Server, Entity Framework Core, and React**.
 
-- C#
-- Java
-- .NET Core
-- ASP.NET Core
-- React
-- SQL Server
-- MongoDB
-- Azure
-- AWS
+I'm passionate about backend engineering, distributed systems, clean architecture, and solving challenging algorithmic problems.
 
-## Currently Learning
+## ⚙️ Tech Stack
 
-- Distributed Systems
-- System Design
-- Open Source Contribution
-- Data Structures & Algorithms
+### Languages
 
-## Featured Projects
+Java • C# • Python • SQL
 
-⭐ AlgoMorph – Algorithm Visualizer
+### Backend
 
-⭐ ChainBallot – Secure Online Voting Platform
+.NET Core
+
+ASP.NET Core
+
+REST APIs
+
+Entity Framework Core
+
+Microservices
+
+### Frontend
+
+React
+
+TypeScript
+
+HTML
+
+CSS
+
+### Database
+
+SQL Server
+
+MongoDB
+
+### Cloud
+
+Azure
+
+AWS
+
+### Tools
+
+Git
+
+Azure DevOps
+
+Docker
+
+Postman
+
+Visual Studio
+
+## 🚀 Featured Projects
+
+⭐ AlgoMorph
+
+Interactive Algorithm Visualizer
+
+MERN Stack
+
+Algorithm animations
+
+Quiz platform
+
+Notes management
+
+JWT Authentication
+
+---
+
+⭐ ChainBallot
+
+Secure Online Voting Platform
+
+JWT
+
+2FA
+
+REST APIs
+
+MongoDB
+
+Role Based Access
+
+---
+
+⭐ CMWealth
+
+Enterprise Wealth Management Platform
+
+.NET Core
+
+Entity Framework
+
+SQL Server
+
+REST APIs
+
+Transaction Automation
